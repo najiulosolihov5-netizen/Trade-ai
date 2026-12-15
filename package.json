@@ -1,0 +1,11 @@
+{
+  "name": "ai-trader-pro-claude",
+  "version": "0.3.0",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
